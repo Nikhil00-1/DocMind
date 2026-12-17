@@ -17,10 +17,10 @@ export default defineConfig({
     port: 3000,
     proxy: {
       '/api': {
-        target: 'http://localhost:8080',
+        target: 'http://54.206.78.25:8080',
         changeOrigin: true,
         headers: {
-          Origin: 'http://localhost:8080',
+          Origin: 'http://54.206.78.25:8080',
         },
       },
     },
